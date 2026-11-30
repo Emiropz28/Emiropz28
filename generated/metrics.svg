@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="166" viewBox="0 0 864 166" role="img">
+<title>Public GitHub statistics for Emiropz28</title>
+<rect x="1" y="1" width="862" height="164" rx="14" fill="#131b2b" stroke="#60549c"/>
+<g font-family="system-ui,sans-serif">
+<text x="28" y="37" fill="#e1ccff" font-weight="700" font-size="17">GITHUB ACTIVITY</text>
+<text x="28" y="78" font-size="22" fill="#8feafa">2</text><text x="28" y="101" font-size="13" fill="#dbd9ef">Public repositories</text><text x="295" y="78" font-size="22" fill="#8feafa">0</text><text x="295" y="101" font-size="13" fill="#dbd9ef">Stars received</text><text x="560" y="78" font-size="22" fill="#8feafa">3</text><text x="560" y="101" font-size="13" fill="#dbd9ef">Indexed public commits</text>
+<text x="28" y="139" fill="#dbd9ef" font-size="14">Public language bytes (excluding forks) · HTML 100%</text>
+</g>
+</svg>
