@@ -8,46 +8,35 @@ I'm an independent developer building games and software under NOVARCADE. I work
 
 ## Featured NOVARCADE projects
 
-<picture>
-  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/Emiropz28/Emiropz28/main/assets/gallery-mobile.svg">
-  <img alt="Featured projects: SPARKSHOT, SUGARVEIN, THREE SINS DEEP, SEAMSPLIT, FARMLORDS and TAKIPFLOW" src="assets/gallery.svg">
-</picture>
+<p align="center">
+  <a href="https://github.com/Emiropz28/SparkShot"><img src="assets/projects/cosmic.svg" alt="SPARKSHOT project showcase" width="48%"></a>
+  <a href="https://github.com/Emiropz28/Sugarvein"><img src="assets/projects/sugar.svg" alt="SUGARVEIN project showcase" width="48%"></a>
+</p>
 
-### SPARKSHOT
+<p align="center">
+  <a href="https://github.com/Emiropz28/ThreeSinsDeep"><img src="assets/projects/tsd.svg" alt="THREE SINS DEEP project showcase" width="48%"></a>
+  <a href="https://github.com/Emiropz28/SeamSplit"><img src="assets/projects/seamsplit.svg" alt="SEAMSPLIT project showcase" width="48%"></a>
+</p>
 
-A single-player cosmic action game about orbiting planets and slinging through space.  
-**Technology** · Unity  
-**Status** · Coming soon · [Steam](https://store.steampowered.com/app/5355470/SPARKSHOT/)
+<p align="center">
+  <a href="https://github.com/Emiropz28/FarmLords"><img src="assets/projects/farm.svg" alt="FARMLORDS project showcase" width="48%"></a>
+  <a href="https://github.com/Emiropz28/TakipFlow"><img src="assets/projects/takipflow.svg" alt="TAKIPFLOW project showcase" width="48%"></a>
+</p>
 
-### SUGARVEIN
+| Showcase | Technology | Status |
+| --- | --- | --- |
+| [SPARKSHOT](https://github.com/Emiropz28/SparkShot) | Unity · C# | Coming soon on Steam. A public playtest page is available on itch.io. |
+| [SUGARVEIN](https://github.com/Emiropz28/Sugarvein) | Unity · C# | Prototype work documented. Public release status pending. |
+| [THREE SINS DEEP](https://github.com/Emiropz28/ThreeSinsDeep) | Unity 6 · URP | Prototype in development. |
+| [SEAMSPLIT](https://github.com/Emiropz28/SeamSplit) | Android | An offline Android closed-test build was prepared. |
+| [FARMLORDS](https://github.com/Emiropz28/FarmLords) | Roblox Studio · Luau · Rojo · Blender · Python | Development build documented. Public launch status pending. |
+| [TAKIPFLOW](https://github.com/Emiropz28/TakipFlow) | React · TypeScript · Tauri | Windows build verified. Public download pending. |
 
-Project details pending public confirmation.  
-**Technology** · Pending confirmation  
-**Status** · Pending confirmation
+## Other projects and tools
 
-### THREE SINS DEEP
-
-An open-world game prototype set in an İzmir-inspired coastal city.  
-**Technology** · Unity 6 · URP  
-**Status** · Prototype
-
-### SEAMSPLIT
-
-A casual mobile game for Android.  
-**Technology** · Android  
-**Status** · Closed-test build · [Public privacy policy](https://github.com/Emiropz28/seamsplit-privacy)
-
-### FARMLORDS
-
-Project details pending public confirmation.  
-**Technology** · Pending confirmation  
-**Status** · Pending confirmation
-
-### TAKIPFLOW
-
-A desktop software project built with React and Tauri.  
-**Technology** · React · Tauri  
-**Status** · Windows build verified
+- **METRIA Ads Studio** · Local Windows tool for assembling short product videos from reference images and narration.
+- **METRIA storefront** · E-commerce storefront and theme implementation.
+- **Method A** · Product concept and specification.
 
 ## Technology stack
 
